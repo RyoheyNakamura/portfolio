@@ -246,7 +246,7 @@ work('meiji-kajuugumi', {
   spotify:    '',
   bandcamp:   '',
 
-  title:     '明治株式会社 - 果汁グミ<br>CM「ぷにぷにくだもの篇」',
+  title:     '株式会社明治 - 果汁グミ<br>CM「ぷにぷにくだもの篇」',
   titleEn:   'Meiji - Kajuugumi<br>CM "Punipuni Kudamono" Remix',
 
   desc: "しなこさんが出演している『果汁グミ』のTVCM「ぷにぷにくだもの篇」のリミックスを担当いたしました。<br>原曲「しなこワールド」をCM用に編曲し、音楽プロデュースにも参加しています。",
