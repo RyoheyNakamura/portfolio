@@ -1462,7 +1462,7 @@
   </style>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;1,400&family=Urbanist:wght@400;500&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=20261109-external-link-hover">
+<link rel="stylesheet" href="site.css?v=20261201-budget-heatmap">
 <noscript><style>header.on-opening{opacity:1;visibility:visible;pointer-events:auto}</style></noscript>
 </head>
 <body>
@@ -1582,6 +1582,62 @@
         <li><span class="step-label" data-i18n="com_s4">本制作・納品</span></li>
       </ol>
     </div>
+    <details class="commission-budget reveal">
+      <summary class="budget-toggle">
+        <span data-i18n="com_budget_toggle">予算の目安</span>
+        <span class="budget-toggle-icon" aria-hidden="true"></span>
+      </summary>
+      <div class="budget-panel">
+        <p class="budget-desc" data-i18n="com_budget_desc">用途 × 規模ごとのご相談目安です。色が濃いほどご相談の多い帯域で、内容・尺・権利範囲・納期により変動します。</p>
+        <div class="budget-legend" aria-hidden="true">
+          <span data-i18n="com_budget_low">少なめ</span>
+          <span class="budget-legend-bar"></span>
+          <span data-i18n="com_budget_high">多い帯域</span>
+        </div>
+        <div class="budget-chart">
+          <div class="budget-axis-row" aria-hidden="true">
+            <span class="budget-axis-spacer"></span>
+            <div class="budget-axis">
+              <span class="axis-tick" style="left:0%" data-i18n="com_budget_a0">0万</span>
+              <span class="axis-tick" style="left:16.667%" data-i18n="com_budget_a1">5万</span>
+              <span class="axis-tick" style="left:33.333%" data-i18n="com_budget_a2">10万</span>
+              <span class="axis-tick" style="left:50%" data-i18n="com_budget_a3">15万</span>
+              <span class="axis-tick" style="left:66.667%" data-i18n="com_budget_a4">20万</span>
+              <span class="axis-tick" style="left:83.333%" data-i18n="com_budget_a5">25万</span>
+              <span class="axis-tick axis-tick-end" style="left:100%" data-i18n="com_budget_a6">30万円+</span>
+            </div>
+          </div>
+          <div class="budget-rows">
+            <div class="budget-row">
+              <span class="budget-label" data-i18n="com_f1_t">映像音楽</span>
+              <div class="budget-track" aria-hidden="true">
+                <div class="budget-bar" style="--peak:50%;--sl:24%;--sr:100%;"></div>
+              </div>
+              <span class="sr-only" data-i18n="com_budget_r1_sr">目安：約8万円〜30万円以上（中心帯15万円前後）</span>
+            </div>
+            <div class="budget-row">
+              <span class="budget-label" data-i18n="com_f2_t">楽曲制作・プロデュース</span>
+              <div class="budget-track" aria-hidden="true">
+                <div class="budget-bar" style="--peak:44%;--sl:26%;--sr:100%;"></div>
+              </div>
+              <span class="sr-only" data-i18n="com_budget_r2_sr">目安：約5万円〜30万円以上（中心帯12〜15万円前後）</span>
+            </div>
+            <div class="budget-row">
+              <span class="budget-label" data-i18n="com_fsd_t">サウンドデザイン</span>
+              <div class="budget-track" aria-hidden="true">
+                <div class="budget-bar" style="--peak:33%;--sl:18%;--sr:85%;"></div>
+              </div>
+              <span class="sr-only" data-i18n="com_budget_r3_sr">目安：約5万円〜30万円以上（中心帯10万円前後）</span>
+            </div>
+          </div>
+        </div>
+        <ul class="budget-notes" role="list">
+          <li data-i18n="com_budget_n1">ご予算が目安に届かない場合でも、企画内容やスケジュール次第で柔軟にご相談いただけます。</li>
+          <li data-i18n="com_budget_n2">著作権の買取・譲渡が含まれる場合や、収録立ち会い・ミックス/マスタリングの有無等により変動します。</li>
+          <li data-i18n="com_budget_n3">お問い合わせの際は、差し支えない範囲でご希望の予算をお書き添えください。</li>
+        </ul>
+      </div>
+    </details>
     <div class="commission-cta reveal">
       <p class="commission-note" data-i18n="com_note">上記以外の音まわりのご相談も歓迎です。納期・費用は内容によって変わります。</p>
       <a class="works-cta-btn" href="mailto:contact@ryoheynakamura.com" data-i18n="com_mail">メールで相談する</a>
@@ -1857,6 +1913,23 @@
         com_s2:             "ヒアリングとお見積り",
         com_s3:             "デモと方向性のすり合わせ",
         com_s4:             "本制作・納品",
+        com_budget_toggle:  "予算の目安",
+        com_budget_desc:    "用途 × 規模ごとのご相談目安です。色が濃いほどご相談の多い帯域で、内容・尺・権利範囲・納期により変動します。",
+        com_budget_low:     "少なめ",
+        com_budget_high:    "多い帯域",
+        com_budget_a0:      "0万",
+        com_budget_a1:      "5万",
+        com_budget_a2:      "10万",
+        com_budget_a3:      "15万",
+        com_budget_a4:      "20万",
+        com_budget_a5:      "25万",
+        com_budget_a6:      "30万円+",
+        com_budget_r1_sr:   "目安：約8万円〜30万円以上（中心帯15万円前後）",
+        com_budget_r2_sr:   "目安：約5万円〜30万円以上（中心帯12〜15万円前後）",
+        com_budget_r3_sr:   "目安：約5万円〜30万円以上（中心帯10万円前後）",
+        com_budget_n1:      "ご予算が目安に届かない場合でも、企画内容やスケジュール次第で柔軟にご相談いただけます。",
+        com_budget_n2:      "著作権の買取・譲渡が含まれる場合や、収録立ち会い・ミックス/マスタリングの有無等により変動します。",
+        com_budget_n3:      "お問い合わせの際は、差し支えない範囲でご希望の予算をお書き添えください。",
         com_note:           "上記以外の音まわりのご相談も歓迎です。納期・費用は内容によって変わります。",
         com_mail:           "メールで相談する",
         view_external:            "外部サイトで見る",
@@ -1910,6 +1983,23 @@
         com_s2:             "Hearing & quote",
         com_s3:             "Demo & direction check",
         com_s4:             "Production & delivery",
+        com_budget_toggle:  "Fee guide",
+        com_budget_desc:    "Indicative fee ranges by scope and scale. Darker shading marks more common ranges; actual quotes vary by length, deliverables, rights, and schedule.",
+        com_budget_low:     "Less common",
+        com_budget_high:    "More common",
+        com_budget_a0:      "¥0",
+        com_budget_a1:      "¥50k",
+        com_budget_a2:      "¥100k",
+        com_budget_a3:      "¥150k",
+        com_budget_a4:      "¥200k",
+        com_budget_a5:      "¥250k",
+        com_budget_a6:      "¥300k+",
+        com_budget_r1_sr:   "Indicative range: roughly 80k to 300k+ JPY, centered around 150k JPY",
+        com_budget_r2_sr:   "Indicative range: roughly 50k to 300k+ JPY, centered around 120k to 150k JPY",
+        com_budget_r3_sr:   "Indicative range: roughly 50k to 300k+ JPY, centered around 100k JPY",
+        com_budget_n1:      "Even if your budget is below these ranges, feel free to reach out — I can often be flexible depending on the project and schedule.",
+        com_budget_n2:      "Fees vary depending on rights transfer/buyout, recording session attendance, and mixing/mastering.",
+        com_budget_n3:      "When reaching out, please include an approximate budget if available.",
         com_note:           "Other sound-related inquiries are welcome. Schedule and fees depend on the project.",
         com_mail:           "Get in touch",
         view_external:            "View on external site",
